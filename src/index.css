@@ -1,4 +1,5 @@
 body {
+  height: 100vh;
   background-color: #303030;
   color: white;
   display: grid;
@@ -68,10 +69,28 @@ li:hover {
 
 button:hover {
   cursor: pointer;
-  border: solid white;
+  box-shadow: 3px 3px 3px #9B2727;
 }
 
 button:active {
   border: none;
   box-shadow: inset 3px 3px 3px #691B1B;
+}
+
+@media screen and (max-width: 600px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "h1"
+    "list"
+    "details";
+  }
+
+  #list {
+    grid-area: list;
+  }
+
+  #details {
+    grid-area: details;
+  }
 }
