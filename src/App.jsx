@@ -6,7 +6,7 @@ export default function App() {
 
   const EpisodeList = () => {
     return (
-      <section>
+      <section id="list">
         <h2>Episodes</h2>
         <ul>
           {episodeList.map((episode) => {
@@ -29,13 +29,13 @@ export default function App() {
   const EpisodeDetails = () => {
     if (!selectedEpisode.title) {
       return (
-        <section>
+        <section id="details">
           <h2>Please Select an Episode</h2>
         </section>
       )
     }
     return (
-      <section>
+      <section id="details">
         <h2>Episode {selectedEpisode.id}</h2>
         <h3>{selectedEpisode.title}</h3>
         <p>{selectedEpisode.description}</p>
